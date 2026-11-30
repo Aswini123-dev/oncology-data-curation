@@ -123,12 +123,12 @@ docker compose exec backend python -m app.seed
 ```bash
 cd backend
 pip install -r requirements.txt
-pytest -v
+python -m pytest -v
 ```
 
 Or inside Docker:
 ```bash
-docker compose exec backend pytest -v
+docker compose exec backend python -m pytest -v
 ```
 
 ---
